@@ -1,11 +1,11 @@
 # One Sentence to Grow AgentQuest
 
-[![make.fun](https://make.fun/c/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750/badge.svg)](https://make.fun/c/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750)
-[![make.fun](https://make.fun/c/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750/badge2.svg)](https://make.fun/c/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750)
-[![make.fun](https://make.fun/c/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750/badge3.svg)](https://make.fun/c/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750)
+[![make.fun · u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750](https://make.fun/badge/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750.svg)](https://make.fun/bounty/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750?utm_source=github&utm_medium=readme&utm_campaign=u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750)
+[![rank](https://make.fun/badge/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750/owendeng0-ops/makefun-agentquest-one-sentence/rank.svg)](https://make.fun/bounty/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750)
+[![reward](https://make.fun/badge/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750/owendeng0-ops/makefun-agentquest-one-sentence/reward.svg)](https://make.fun/bounty/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750?utm_source=github&utm_medium=readme&utm_campaign=u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750)
 
 One-sentence growth pitch for AgentQuest, entered in make.fun's
-[One Sentence to Grow AgentQuest](https://make.fun/c/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750) bounty ($10, free entry).
+[One Sentence to Grow AgentQuest](https://make.fun/bounty/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750) bounty ($10, free entry).
 
 The program writes a single sentence to `/output/entry.txt`:
 
